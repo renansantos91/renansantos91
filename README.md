@@ -41,17 +41,6 @@ Cursando **Análise e Desenvolvimento de Sistemas** (conclusão prevista: 07/202
 
 ---
 
-### Projetos em destaque
-
-- **[ai-code-analyzer](https://github.com/Renan1919/ai-code-analyzer)** — Analisador de código com integração à API do Gemini *(React, Vite, JavaScript)*.
-- **[linux-management2](https://github.com/Renan1919/linux-management2)** — Script em Shell para provisionamento automatizado de servidor Apache em Linux.
-- **[linux-user-management](https://github.com/Renan1919/linux-user-management)** — Automação de criação e gestão de usuários, grupos e permissões em ambiente Linux *(Shell)*.
-- **[linux-site-dio](https://github.com/Renan1919/linux-site-dio)** — Script de implantação de aplicação web em servidor Linux.
-
-> Mais estudos e projetos pessoais estão em [@Renan1919](https://github.com/Renan1919).
-
----
-
 ### GitHub Stats
 
 <div align="center">
@@ -62,5 +51,5 @@ Cursando **Análise e Desenvolvimento de Sistemas** (conclusão prevista: 07/202
 ---
 
 <div align="center">
-  <sub>Colombo, PR • Contato: <a href="mailto:renangsantos.it@gmail.com">renangsantos.it@gmail.com</a></sub>
+  <sub>Contato: <a href="mailto:renangsantos.it@gmail.com">renangsantos.it@gmail.com</a></sub>
 </div>
